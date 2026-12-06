@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!--これはひつようなやつ↑-->
+
+<html lang="ja">
+<!--htmlで囲む。言語は基本日本語-->
+
+    <head>
+        <meta charset="UTF-8">
+        <title>おれのHP</title>
+    </head>
+    <body>
+    <header>
+        <!--ヘッダーwebページの上の記載-->
+    </header>
+    <main>
+        <!--メイン部分の記載-->
+        <h1><span style="color:red">赤坂隼佑</span>のホームページ</h1>
+        <h2>自己紹介</h2>
+        <p>大阪経済大学三回生の赤坂隼佑です！</p>
+        <!--pタグは段落-->
+        <h2>プロフィール</h2>
+        <div>
+            <!--divで区切る-->
+                <p>好きな食べもの：ジャワカレー</p>
+            <img src="carry.webp" alt="カレーの画像" width="200px">
+            <!--imgは終了いらない。-->
+            <table>
+                <tr>
+                    <th>従食で食べたものランキング</th>
+                    <th>食べた回数</th>
+                    <th>おいしさ</th>
+                </tr>
+                <tr>
+                    <td>ジャワカレー</td>
+                    <td>120回くらい</td>
+                    <td>ずっとおいしい</td>
+                </tr>
+                <tr>
+                    <td>オムライス</td>
+                    <td>5回</td>
+                    <td>絶品</td>
+                </tr>
+                <tr>
+                    <td>和風ハンバーグ</td>
+                    <td>3回</td>
+                    <td>普通</td>
+                </tr>
+            </table>
+        </div>
+        <!--h1は見出し。h1>>h6ってサイズで小さくなる-->
+        <p>バレー部でした。今参考にしてる動画↓（無断転載）
+        </p>
+        <video src="varryball.mp4" width="200px" controls></video>
+        <!--ビデオはコントロールつけとけ-->
+        <p>今好きなアーティスト</p>
+        <ul>
+            <li>Vaundy</li>
+            <li>KingGnu</li>
+            <li>米津玄師</li>
+        </ul>
+        <div>
+            <label for="name">あなたの好きなアーティスト</label>
+            <input type="text" id="name">
+        </div>
+        <div>
+            <label for="registerd">登録済み</label>
+            <input type="checkbox" id="registerd">
+            <!--idとラベルが紐づかれる-->
+        </div>
+        <div>
+            <label for="food">食べ物</label>
+            <select id="food">
+                <option>鳥</option>
+                <option>豚</option>
+                <option>牛</option>
+            </select>
+        </div>
+        <div>
+            <input type="button" value="全部未実装">
+        </div>
+    </main>
+    <footer>
+        <!--フッター下のほうの記載-->
+        <a href="https://www.amazon.co.jp/%E3%81%9D%E3%81%97%E3%81%A6%E8%AA%B0%E3%82%82%E3%81%84%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F-%E3%83%8F%E3%83%A4%E3%82%AB%E3%83%AF%E6%96%87%E5%BA%AB%E2%80%95%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E6%96%87%E5%BA%AB-%E3%82%A2%E3%82%AC%E3%82%B5%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC/dp/4151310800">
+            今好きな本
+            <img src="book.png" alt="本の画像" width="50px">
+        </a>
+    </footer>
+    </body>
+</html>
